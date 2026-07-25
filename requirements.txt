@@ -1,0 +1,13 @@
+python-dotenv
+openai
+groq
+tqdm
+pdf2image
+pdfplumber
+torch
+langchain
+langchain-core
+langchain-huggingface
+langchain-chroma
+chromadb
+sentence-transformers
